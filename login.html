@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">✈ FlyNow</div>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+    <ul class="nav-links" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="signup.html">Signup</a></li>
+      <li><a href="login.html" id="login-link">Login</a></li>
+      <li><a href="#" id="logout-link" style="display:none;">Logout</a></li>
+    </ul>
+  </header>
+
+  <h2>Login</h2>
+  <form onsubmit="handleLogin(event)">
+    <input type="email" id="loginEmail" placeholder="Enter email" required><br>
+    <input type="password" id="loginPassword" placeholder="Enter password" required><br>
+    <button type="submit">Login</button>
+  </form>
+
+  <script src="login.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
